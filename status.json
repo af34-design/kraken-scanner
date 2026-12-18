@@ -1,0 +1,17 @@
+{
+ "startedAt": 1798920550,
+ "ok": [
+  "bitcoin",
+  "ethereum",
+  "solana",
+  "ripple",
+  "binancecoin",
+  "dogecoin",
+  "crypto-com-chain",
+  "pump-fun"
+ ],
+ "failed": {},
+ "warnings": [],
+ "finishedAt": 1798920576,
+ "newAlerts": 0
+}
